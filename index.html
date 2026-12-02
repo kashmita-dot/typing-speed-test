@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Typing Speed Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>⌨️ Typing Speed Test</h1>
+    <button class="icon-btn" id="theme" aria-label="Toggle theme">🌓</button>
+  </header>
+
+  <div class="card">
+    <div id="game">
+      <div class="top">
+        <div class="modes" id="modes">
+          <button data-t="15">15s</button>
+          <button data-t="30" class="active">30s</button>
+          <button data-t="60">60s</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b id="time">30</b><small>Seconds</small></div>
+          <div class="stat"><b id="wpm">0</b><small>WPM</small></div>
+          <div class="stat"><b id="acc">100%</b><small>Accuracy</small></div>
+        </div>
+      </div>
+      <div class="words" id="words"></div>
+      <textarea id="hidden" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+      <div class="hint">
+        <span id="hintText">Click the text and start typing. The timer begins on your first key.</span>
+        <button class="primary" id="restart">Restart (Tab)</button>
+      </div>
+    </div>
+
+    <div class="result" id="result">
+      <div class="badge hidden" id="newBest">🏆 New personal best!</div>
+      <div class="big"><span id="rWpm">0</span> <small style="font-size:1.1rem;color:var(--muted)">WPM</small></div>
+      <div class="grid">
+        <div class="stat"><b id="rAcc">0%</b><small>Accuracy</small></div>
+        <div class="stat"><b id="rOk">0</b><small>Correct chars</small></div>
+        <div class="stat"><b id="rBad">0</b><small>Mistakes</small></div>
+        <div class="stat"><b id="rBest">0</b><small>Best (this mode)</small></div>
+      </div>
+      <button class="primary" id="again">Try again</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
